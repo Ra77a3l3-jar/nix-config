@@ -32,6 +32,9 @@ in
 
     lgit = "lazygit";
     ldoc = "lazydocker";
+
+    em = "emacs -nw";
+    emg = "emacs";
   };
 
   programs.bash.shellAliases = ezaAliases;
