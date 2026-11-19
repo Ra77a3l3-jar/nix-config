@@ -1,17 +1,8 @@
-{ inputs, ... }:
+{ pkgs-unstable, ... }:
 
 {
-  imports = [
-    inputs.neovim-nvf.homeManagerModules.default
-  ];
-
-  programs.nvf = {
+  programs.neovim = {
     enable = true;
-
-    settings = {
-      imports = [
-        ./modules
-      ];
-    };
+    package = pkgs-unstable.neovim-unwrapped;
   };
 }

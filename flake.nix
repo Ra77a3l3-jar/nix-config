@@ -23,11 +23,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    neovim-nvf = {
-      url = "github:notashelf/nvf";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
-
     helix-steel = {
       url = "github:Ra77a3l3-jar/helix/steel-personal-branch";
     };
@@ -53,7 +48,6 @@
       home-manager,
       zen-browser,
       helium,
-      neovim-nvf,
       helix-steel,
       nhx,
       mistral-vibe,
@@ -78,7 +72,6 @@
           pkgs-unstable
           zen-browser
           helium
-          neovim-nvf
           helix-steel
           nhx
           mistral-vibe
