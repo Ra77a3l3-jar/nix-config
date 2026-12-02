@@ -1035,11 +1035,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1794937699,
-        "narHash": "sha256-Ydc60E5CpRozBupNimUQbV67Bv1vXqk+I6xemChw5DQ=",
+        "lastModified": 1796120812,
+        "narHash": "sha256-l+c7LDNmbyKS+VU0UMum+zEkVk56sInoYLfx/x1sz9c=",
         "owner": "mistralai",
         "repo": "mistral-vibe",
-        "rev": "63dab302305c80131ea1e5b1c3cb18c2a4fd96d3",
+        "rev": "4f1f29beb9586757b1015728913f842bfb1f9def",
         "type": "github"
       },
       "original": {
