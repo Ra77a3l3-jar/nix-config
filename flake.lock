@@ -49,6 +49,21 @@
         "type": "github"
       }
     },
+    "crane_2": {
+      "locked": {
+        "lastModified": 1793836618,
+        "narHash": "sha256-TREenflwEjxOSq292FYwbc3kEm7TDRtXCZRNWEdjBmg=",
+        "owner": "ipetkov",
+        "repo": "crane",
+        "rev": "79fd63528501446749c09f08cad486a58c7d173e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ipetkov",
+        "repo": "crane",
+        "type": "github"
+      }
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -1249,11 +1264,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1789196581,
-        "narHash": "sha256-yJr1Bt4fKkKIpPYbsKGqJ0VFdoDnURgRwuffmBQ2WzY=",
+        "lastModified": 1795689650,
+        "narHash": "sha256-gvke5rg5P9S2TAXdOASCqEPc/OdvPKaHIGoMlbYLJ/E=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "228ecefb6329d5a531b77b46b581a2f0c26ee056",
+        "rev": "8771c4aba509d6efb8bf376fd8cb657cce52b013",
         "type": "github"
       },
       "original": {
@@ -1264,15 +1279,16 @@
     },
     "sonora": {
       "inputs": {
+        "crane": "crane_2",
         "nixpkgs": "nixpkgs_4",
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1793625051,
-        "narHash": "sha256-AGcduHyNtfvmvyTC0nTyCZeidE2HbYeC4Yp04FD9G/4=",
+        "lastModified": 1796225209,
+        "narHash": "sha256-FKdg7OLQp2JFPiMXNO1ZWeDy2yZW2s8qxjbFajh2tGw=",
         "owner": "sonorahq",
         "repo": "sonora",
-        "rev": "21936eef7e4e056aece7d0762b9e89336d9643fb",
+        "rev": "2896556c58ca17d235be311e161a7e9e1f0a49e3",
         "type": "github"
       },
       "original": {
