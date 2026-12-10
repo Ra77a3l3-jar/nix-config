@@ -5,8 +5,6 @@ let
   hyprPackages = inputs.hyprnix.packages.${pkgs.stdenv.hostPlatform.system};
 in
 {
-  imports = [ ./scroll-overview.nix ];
-
   programs.hyprland = {
     enable = true;
     withUWSM = false;
