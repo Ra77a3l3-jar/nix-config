@@ -15,6 +15,7 @@ Run these from the repository root as your regular user. Scripts that need syste
 | [`update-nvidia-driver.sh`](update-nvidia-driver.sh) | Updates Legion's Nix NVIDIA driver pin to match the installed driver. |
 | [`setup-iphone-backup.sh`](setup-iphone-backup.sh) | Installs backup tools, sets up OneDrive, and runs the first encrypted iPhone backup and sync. |
 | [`backup-iphone.sh`](backup-iphone.sh) | Makes a later full iPhone backup in `~/Phone`; it does not sync to OneDrive. |
+| [`setup-eac-palantir.sh`](setup-eac-palantir.sh) | On NixOS palantir: switches GRUB to the CachyOS-signed systemd-boot, enrolls the official CachyOS EAC CA in Secure Boot and signs the normal kernels, so the `NixOS (eac)` boot entry can run Fortnite's EAC. Run with `sudo`. |
 
 For a new Fedora setup, start with `./scripts/install.sh`. The NVIDIA, Hyprland, dotfiles, and iPhone scripts are separate.
 
