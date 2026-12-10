@@ -3,7 +3,7 @@ vim.pack.add({
   { src = 'https://github.com/nvim-mini/mini.nvim' },
   { src = 'https://github.com/nvim-lua/plenary.nvim' },
   { src = 'https://github.com/nvim-telescope/telescope.nvim' },
-  { src = 'https://github.com/nvim-treesitter/nvim-treesitter' },
+  -- nvim-treesitter + parsers come from nix (programs.neovim.plugins)
   { src = 'https://github.com/kdheepak/monochrome.nvim' },
 })
 
@@ -132,8 +132,7 @@ vim.lsp.config('pyright', {
 })
 vim.lsp.enable({ 'clangd', 'zls', 'hls', 'pyright' })
 
-require('nvim-treesitter').setup({ install_dir = vim.fn.stdpath('data') .. '/site' })
-require('nvim-treesitter').install({ 'c', 'bash', 'zig', 'rust', 'asm', 'haskell', 'nix', 'python' }):wait(600000)
+-- parsers come from nix (home/editor/nvim/default.nix), see share/nvim/site/parser
 vim.treesitter.language.register('bash', 'sh')
 vim.api.nvim_create_autocmd('FileType', {
   pattern = { 'c', 'sh', 'bash', 'zig', 'rust', 'asm', 'haskell', 'nix', 'python' },
