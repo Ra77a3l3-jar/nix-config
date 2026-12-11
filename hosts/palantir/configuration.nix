@@ -84,6 +84,8 @@ in
   specialisation.eac.configuration = {
     cachyos-eac.enable = true;
     services.epic-eac.enable = true;
+
+    hardware.nvidia.open = lib.mkForce false;
   };
 
   # Secure Boot stays on for both entries, so every rebuild drops a new
